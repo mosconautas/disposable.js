@@ -7,9 +7,13 @@
     "author": "DouglasSerena",
     "description": "This is a disposable for creating plugins for the mosconautas",
     "license": "GPL-3.0",
+    "publishConfig": {
+        "access": "public",
+        "registry": "https://registry.npmjs.org"
+    },
     "repository": {
         "type": "git",
-        "url": "git@github.com:mosconautas/disposable.js.git"
+        "url": "git+https://github.com/mosconautas/disposable.js.git"
     },
     "scripts": {
         "build": "tsc -p tsconfig.build.json",
@@ -28,5 +32,9 @@
         "tsx": "^3.14.0",
         "typescript": "^5.1.6"
     },
-    "dependencies": {}
+    "dependencies": {},
+    "homepage": "https://github.com/mosconautas/disposable.js#readme",
+    "bugs": {
+        "url": "https://github.com/mosconautas/disposable.js/issues"
+    }
 }
